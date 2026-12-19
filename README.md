@@ -11,14 +11,14 @@ FlowStudioSDK runs Bureau Flow Studio flows in your iOS app.
 
 1. In Xcode, select **File > Add Package Dependencies**.
 2. Enter `https://github.com/Bureau-Inc/FlowStudio.git`.
-3. Select **Up to Next Major Version** from `0.0.2`.
+3. Select **Up to Next Major Version** from `0.0.3`.
 4. Add the `FlowStudioSDK` product to your app target.
 
 Or add the package to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Bureau-Inc/FlowStudio.git", from: "0.0.2")
+    .package(url: "https://github.com/Bureau-Inc/FlowStudio.git", from: "0.0.3")
 ],
 targets: [
     .target(
